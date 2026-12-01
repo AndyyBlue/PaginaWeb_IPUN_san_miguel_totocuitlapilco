@@ -300,7 +300,7 @@
       @media (max-width:600px){
         .videos{width:95%;height: auto;}
         .imagen{width:80%;}
-        .over-text{width:100%;font-size:2rem;}
+        .over-text{width:100%;font-size:1.5rem;}
         .over-text2{width:100%;font-size:2rem;width:70%;text-align:center;}
         .foot{
           padding:1.5rem 1rem;
