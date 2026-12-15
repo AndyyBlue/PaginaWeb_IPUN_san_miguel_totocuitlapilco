@@ -277,7 +277,7 @@
       }
       .videos{width: 600px;height:auto; max-width: 100%;}
       .video-container{text-align: center;}
-      .imagen{width:40%;}
+      .imagen{width:80%;}
       .over-text{color:white;font-size:2.7rem;font-family:'Lora', serif;background: rgba(0,0,0,0.5);padding: 10px 20px;width:90%;border-radius: 8px;}
       .over-text2{color:white;font-size:2.7rem;font-family:'Playfair Display', serif;background: rgba(0,0,0,0.5);padding: 10px 20px;width:50%;border-radius: 8px;}
       .n a {
@@ -299,7 +299,7 @@
       
       @media (max-width:600px){
         .videos{width:95%;height: auto;}
-        .imagen{width:80%;}
+        .imagen{width:95%;}
         .over-text{width:100%;font-size:1.5rem;}
         .over-text2{width:100%;font-size:2rem;width:70%;text-align:center;}
         .foot{
@@ -359,6 +359,7 @@
          .site-title{font-size:1.2rem}
       }
       @media only screen and (min-width:601px){
+        .imagen{width:95%;}
         .foot{padding:1rem 0.75rem;margin-top:1rem;}
         .foot2{font-size:0.75rem;}
         .fondo{
